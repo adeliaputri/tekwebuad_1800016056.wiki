@@ -28,7 +28,7 @@ _Angular JS merupakan framework javascript open souce yang dirilis oleh google p
 
 
 
-**BERIKUT INI MERUPAKAN LANGKAH-LANGKAH MENGINSTALL ANGULAR:**
+**BERIKUT INI MERUPAKAN LANGKAH-LANGKAH MENGINSTALL ANGULAR DAN MEMBUAT FILE BARU :**
 
 1. Sebelumnya pastikan PC anda sudah terinstall node js dan npm. jika belum silahkan download terlebih dahulu di https://nodejs.org/en/download/
 
@@ -71,10 +71,10 @@ Maka akan muncul tampilan seperti ini
 9. Kemudian buka file **app.component.ts** , **app.component.html** dan file lain yang diperlukan untuk melakukan modifikasi
 ![9](https://user-images.githubusercontent.com/62319506/77820749-12b10900-7117-11ea-92ff-644100b4fd9e.jpg)
 
-10. Selanjutnya membuat file baru dengan nama Halaman-utama.html. masukkan isi dari hmtl tersebut
+10. Selanjutnya membuat file baru dengan nama Halaman-utama.html ,  masukkan isi dari hmtl tersebut
 ![10](https://user-images.githubusercontent.com/62319506/77820754-15136300-7117-11ea-88d5-4bdf05e5d90c.jpg)
 
-11.  Setelah halaman-utama.html dibuat. maka lakukan pengubahan dibagian file app.component.ts, ubah barisan templateUrl yang semula berisi pemanggilan terhadap file app.component.html menjadi pemanggilan file Halaman-utama.html yang telah dibuat tadi. 
+11.  Setelah halaman-utama.html dibuat, maka lakukan pengubahan dibagian file app.component.ts, ubah barisan templateUrl yang semula berisi pemanggilan terhadap file app.component.html menjadi pemanggilan file Halaman-utama.html yang telah dibuat tadi. 
 ![11](https://user-images.githubusercontent.com/62319506/77820755-1775bd00-7117-11ea-9e62-f0056bf7b32a.jpg)
 
 12. Ada bagian index.html kita tidak perlu mengubah apapun.
