@@ -1,4 +1,5 @@
 **APA ITU ANGULAR ?**
+
 **YUK KEPOIN APA ITU ANGULAR DAN CARA INSTALLNYA 👍** 
 
 Angular JS merupakan framework javascript open souce yang dirilis oleh google pada tahun 2009. Konsep dari Angular JS adalah meningkatkan fungsi dari HTML untuk membangun web app. Bayangkan awalnya HTML hanya digunakan untuk membuat halaman website statis dan kini bisa berfungsi untuk membuat web app dengan menggunakan Angular JS.
@@ -27,9 +28,9 @@ Hal yang paling di penting untuk diperhatikan adalah pastikan perintah sudah ses
  - selanjutnya akan ada perintah untuk memilih format stylesheet yang diinginkan . disini saya memilih menggunakan format CSS. hasilnya akan terlihat pada gambar dibawah ini
 ![4](https://user-images.githubusercontent.com/62319506/77816587-462f6b80-70f6-11ea-89b9-ff1c2a9cbaa8.jpg)
 
-6. selanjutnya untuk melihat hasil yang telah dibuat masukkan perintah :
+6. Selanjutnya untuk melihat hasil yang telah dibuat masukkan perintah :
 _ng serve_. 
-maka akan muncul hasil seperti ini.
+Maka akan muncul hasil seperti ini.
 ![5](https://user-images.githubusercontent.com/62319506/77816589-47609880-70f6-11ea-8d5a-01a25fb0de48.jpg)
 
 7. Kemudian buka lah pada google chrome atau app untuk mengakses website yang ada dengan mengetikkan : 
