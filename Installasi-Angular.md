@@ -1,5 +1,11 @@
+APA ITU ANGULAR ?
+YUK KEPOIN APA ITU ANGULAR DAN CARA INSTALLNYA 👍 
+
+Angular JS merupakan framework javascript open souce yang dirilis oleh google pada tahun 2009. Konsep dari Angular JS adalah meningkatkan fungsi dari HTML untuk membangun web app. Bayangkan awalnya HTML hanya digunakan untuk membuat halaman website statis dan kini bisa berfungsi untuk membuat web app dengan menggunakan Angular JS.
+
 ###  Berikut adalah langkah-langkah menginstallasi Angular:
-1. Sebelumnya pastikan PC anda sudah terinstall node js dan npm 
+
+1. Sebelumnya pastikan PC anda sudah terinstall node js dan npm. jika belum silahkan download terlebih dahulu di https://nodejs.org/en/download/
 
 2. Selanjutnya buka command prompt untuk mengecek apakah node js dan npm benar-benar sudah terinstall. 
 ketikkan perintah node -v dan npm -v untuk memastikan node js dan npm sudah terinstall atau belum
@@ -30,7 +36,7 @@ http://localhost:4200/
 Maka akan muncul tampilan seperti ini 
 ![6](https://user-images.githubusercontent.com/62319506/77816590-4891c580-70f6-11ea-83bd-f7a3698f623a.jpg)
 
--8 Selanjutnya buka folder tekweb1800016056 - src - app - kemudian buka seluruh file yang ada di folder app seperti gambar dibawah ini .
+8 Selanjutnya buka folder tekweb1800016056 - src - app - kemudian buka seluruh file yang ada di folder app seperti gambar dibawah ini .
 ![7](https://user-images.githubusercontent.com/62319506/77820747-0dec5500-7117-11ea-8971-b5f63814f3bf.jpg)
 ![8](https://user-images.githubusercontent.com/62319506/77820748-10e74580-7117-11ea-97b5-5f8b236cf51a.jpg)
 
