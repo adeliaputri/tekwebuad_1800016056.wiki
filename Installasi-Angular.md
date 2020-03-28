@@ -30,4 +30,7 @@ http://localhost:4200/
 Maka akan muncul tampilan seperti ini 
 ![6](https://user-images.githubusercontent.com/62319506/77816590-4891c580-70f6-11ea-83bd-f7a3698f623a.jpg)
 
+- ### Selanjutnya buka folder tekweb1800016056 - src - app - kemudian buka seluruh file yang ada di folder app seperti gambar dibawah ini .
+![7](https://usehttps://user-images.githubusercontent.com/62319506/77819725-9830bb00-710f-11ea-8aac-b322r-images.githubusercontent.com/62319506/77819732-a252b980-710f-11ea-8a9b-23e6cbe919c1.jpg)
+![8](https://user-images.githubusercontent.com/62319506/77819733-a383e680-710f-11ea-8aa2-b869d2bb9599.jpg)
 
