@@ -31,6 +31,21 @@ Maka akan muncul tampilan seperti ini
 ![6](https://user-images.githubusercontent.com/62319506/77816590-4891c580-70f6-11ea-83bd-f7a3698f623a.jpg)
 
 - ### Selanjutnya buka folder tekweb1800016056 - src - app - kemudian buka seluruh file yang ada di folder app seperti gambar dibawah ini .
-![7](https://usehttps://user-images.githubusercontent.com/62319506/77819725-9830bb00-710f-11ea-8aac-b322r-images.githubusercontent.com/62319506/77819732-a252b980-710f-11ea-8a9b-23e6cbe919c1.jpg)
-![8](https://user-images.githubusercontent.com/62319506/77819733-a383e680-710f-11ea-8aa2-b869d2bb9599.jpg)
+![7](https://user-images.githubusercontent.com/62319506/77820747-0dec5500-7117-11ea-8971-b5f63814f3bf.jpg)
+![8](https://user-images.githubusercontent.com/62319506/77820748-10e74580-7117-11ea-97b5-5f8b236cf51a.jpg)
+
+- ### kemudian buka file app.component.ts , app.component.html untuk melakukan modifikasi
+![9](https://user-images.githubusercontent.com/62319506/77820749-12b10900-7117-11ea-92ff-644100b4fd9e.jpg)
+
+- ### selanjutnya membuat file baru dengan nama Halaman-utama.html. masukkan isi dari hmtl tersebut
+![10](https://user-images.githubusercontent.com/62319506/77820754-15136300-7117-11ea-88d5-4bdf05e5d90c.jpg)
+
+- ### Setelah halaman-utama.html dibuat. maka lakukan pengubahan dibagian file app.component.ts, ubah barisan templateUrl yang semula berisi pemanggilan terhadap file app.component.html menjadi pemanggilan file Halaman-utama.html yang telah dibuat tadi. 
+![11](https://user-images.githubusercontent.com/62319506/77820755-1775bd00-7117-11ea-9e62-f0056bf7b32a.jpg)
+
+- ### pada bagian index.html kita tidak perlu mengubah apapun.
+![12](https://user-images.githubusercontent.com/62319506/77820756-18a6ea00-7117-11ea-9987-9470ef1b2c24.jpg)
+
+- ### langkah terakhir adalah melihat kembali web atau localhost:4200 yang telah dibuat. maka tampilannya akan seperti isi file dari Halaman-utama.html
+![13](https://user-images.githubusercontent.com/62319506/77820758-19d81700-7117-11ea-840f-deca76dee58e.jpg)
 
