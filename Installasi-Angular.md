@@ -58,6 +58,8 @@ _ng serve_.
 Maka akan muncul hasil seperti ini.
 ![5](https://user-images.githubusercontent.com/62319506/77816589-47609880-70f6-11ea-8d5a-01a25fb0de48.jpg)
 
+SELANJUTNYA LANGKAH MELAKUKAN MODIFIKASI ATAU PENAMBAHAN FILE BARU :
+
 7. Kemudian buka lah pada google chrome atau app untuk mengakses website yang ada dengan mengetikkan : 
 http://localhost:4200/
 Maka akan muncul tampilan seperti ini 
