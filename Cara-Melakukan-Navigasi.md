@@ -65,9 +65,9 @@ component:HalamanComponent
  	}
 Contohnya dapat dilihat dari gambar dibawah ini.
 26.  Pastikan di file app.module.ts telah dilakukan pemanggilan terhadap file HalamanBaruComponent, contohnya dapat dilihat pada gambar dibawah ini. 
-27.. Hal ini dapat dilihat di gambar dibawah :
+27.  Hal ini dapat dilihat di gambar dibawah :
 ![20](https://user-images.githubusercontent.com/62319506/78154629-aa3f9000-7466-11ea-8254-bc86342c0b41.jpg)
-28.	Kita dapat melakukan modifikasi tampilan home dengan mengedit pada file Halaman-baru.component.html. Maka tampilannya akan seperti gambar dibawah ini
+28.  Kita dapat melakukan modifikasi tampilan home dengan mengedit pada file Halaman-baru.component.html. Maka tampilannya akan seperti gambar dibawah ini
 ![21](https://user-images.githubusercontent.com/62319506/78154634-ab70bd00-7466-11ea-9248-1120a173cdb0.jpg)
 
 Hasil Tampilan :
