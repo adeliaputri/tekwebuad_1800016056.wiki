@@ -72,4 +72,8 @@ Contohnya dapat dilihat dari gambar dibawah ini.
 ![21](https://user-images.githubusercontent.com/62319506/78154634-ab70bd00-7466-11ea-9248-1120a173cdb0.jpg)
 
 Hasil Tampilan :
+![22](https://user-images.githubusercontent.com/62319506/78157921-cf360200-746a-11ea-8b33-baa7ece1e26f.jpg)
+![23](https://user-images.githubusercontent.com/62319506/78157940-d52be300-746a-11ea-9031-a8bff2817869.jpg)
+![24](https://user-images.githubusercontent.com/62319506/78157944-d65d1000-746a-11ea-9876-1c770e89af5a.jpg)
+
 
