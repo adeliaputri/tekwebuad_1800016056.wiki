@@ -1,14 +1,14 @@
 Langkah  Membuat Navigasi
-1. Buka CMD dan masuk ke dalam Direktori yang telah dibuat contohnya cd nama direktori yaitu cd tekweb1800016056. 
-2. Setelah masuk kedalam direktori, ketik perintah **ng serve** berfungsi untuk mengaktifkan localhost agar dapat dilihat
+1.      Buka CMD dan masuk ke dalam Direktori yang telah dibuat contohnya cd nama direktori yaitu cd tekweb1800016056. 
+2.      Setelah masuk kedalam direktori, ketik perintah **ng serve** berfungsi untuk mengaktifkan localhost agar dapat dilihat
 ![1](https://user-images.githubusercontent.com/62319506/78154635-aca1ea00-7466-11ea-91f7-d4d92099c577.jpg)
-3. Sebelum itu kita bisa memilih gambar yang diinginkan  dan dapat menampilkan gambar tersebut dengan syntax src. Dapat dilihat pada gambar dibawah ini saya memasukkan perintah src=”assets/FAST_UAD/jpg” berarti file gambar disimpan pada folder assets dengan nama gambar yaitu FAST_UAD
+3.      Sebelum itu kita bisa memilih gambar yang diinginkan  dan dapat menampilkan gambar tersebut dengan syntax src. Dapat dilihat pada gambar dibawah ini saya memasukkan perintah src=”assets/FAST_UAD/jpg” berarti file gambar disimpan pada folder assets dengan nama gambar yaitu FAST_UAD
 ![2](https://user-images.githubusercontent.com/62319506/78154515-8e3bee80-7466-11ea-9349-a8ac47b4ea98.jpg)
-4. Letakkan gambar folder yang sama dengan folder utama
+4.      Letakkan gambar folder yang sama dengan folder utama
 ![3](https://user-images.githubusercontent.com/62319506/78154528-9136df00-7466-11ea-9520-b1e7e87a848e.jpg)
-5. Mengubah atau melakukan modifikasi pada bagian file app.component.html. untuk mendapatkan tampilan yang diinginkan
+5.      Mengubah atau melakukan modifikasi pada bagian file app.component.html. untuk mendapatkan tampilan yang diinginkan
 ![4](https://user-images.githubusercontent.com/62319506/78154529-92680c00-7466-11ea-9305-0ae59521a7d0.jpg)
-6. Kita dapat melakukan pemanggilan link pada bagian home dan student dengan cara menambahkan syntax href, seperti pada gambar dibawah ini.
+6.      Kita dapat melakukan pemanggilan link pada bagian home dan student dengan cara menambahkan syntax href, seperti pada gambar dibawah ini.
 ![5](https://user-images.githubusercontent.com/62319506/78154533-93993900-7466-11ea-8a15-d9862436307e.jpg)
 7.	Jika berhasil maka pada tulisan home dan  student akan berubah menjadi warna biru, seperti pada gambar dibawah ini
 ![6](https://user-images.githubusercontent.com/62319506/78154539-94ca6600-7466-11ea-874c-9be6bbeaa73b.jpg)
