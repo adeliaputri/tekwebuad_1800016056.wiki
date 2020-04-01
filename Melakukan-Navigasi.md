@@ -1,6 +1,6 @@
 Langkah  Membuat Navigasi
 1. Buka CMD dan masuk ke dalam Direktori yang telah dibuat contohnya cd nama direktori yaitu cd tekweb1800016056. 
-2. Setelah masuk kedalam direktori, ketik perintah ng serve berfungsi untuk mengaktifkan localhost agar dapat dilihat
+2. Setelah masuk kedalam direktori, ketik perintah **ng serve** berfungsi untuk mengaktifkan localhost agar dapat dilihat
 ![1](https://user-images.githubusercontent.com/62319506/78154635-aca1ea00-7466-11ea-91f7-d4d92099c577.jpg)
 3. Sebelum itu kita bisa memilih gambar yang diinginkan  dan dapat menampilkan gambar tersebut dengan syntax src. Dapat dilihat pada gambar dibawah ini saya memasukkan perintah src=”assets/FAST_UAD/jpg” berarti file gambar disimpan pada folder assets dengan nama gambar yaitu FAST_UAD
 ![2](https://user-images.githubusercontent.com/62319506/78154515-8e3bee80-7466-11ea-9349-a8ac47b4ea98.jpg)
